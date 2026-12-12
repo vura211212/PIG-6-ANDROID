@@ -1,0 +1,19 @@
+PIG 6 — upload checklist
+
+IMPORTANT: include the hidden .github folder.
+
+Recommended method:
+1. Install/open GitHub Desktop.
+2. Clone your empty GitHub repository.
+3. Extract this ZIP.
+4. Copy ALL extracted contents into the cloned repository folder.
+5. Confirm that this exact file exists:
+   .github/workflows/build-android.yml
+6. Commit to main and push to origin.
+7. Open GitHub → Actions → Build PIG 6 Android APK.
+8. Download PIG-6-Android-debug-APK from Artifacts after a green build.
+
+If using GitHub's website instead:
+Add file → Create new file
+Filename: .github/workflows/build-android.yml
+Paste the contents from .github/workflows/build-android.yml and commit.
